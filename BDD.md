@@ -1,5 +1,3 @@
-# Welcome to the BDD wiki!
-
 This page is mainly focused on solving the tasks given in the BDD assignment.
 
 ## Task 1
